@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\aulaflexa11.05.props" />
+</Project>
